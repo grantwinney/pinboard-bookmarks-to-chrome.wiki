@@ -114,11 +114,20 @@ When I add a tag and rename it to include the AND/OR operators
   and I press the Generate Bookmarks button
 Then I should only get bookmarks that literally have the tag with the operator in it (no boolean comparisons should actually be done)
 
+Given I have tags in the treeview selected and stored
+When I press the Delete Tags Only button
+  and press OK to confirm my decision
+Then selected tags are cleared for the extension
+  and the page is reloaded
+  and the treeview is empty of all previously selected tags
+  and all other settings remain intact
+
 Given I have data stored (tags, options, API Token, etc)
-When I press the Delete Cache button
+When I press the Delete All Cache button
   and press OK to confirm my decision
 Then all storage is cleared for the extension
-  and the page is reloaded (forcing an experience similar to the extension first being installed)
+  and the page is reloaded
+  and the experience is similar to the extension first being installed
   and the "Help" panel is open
 
 Given I add any number of folders and tags to the treeview
