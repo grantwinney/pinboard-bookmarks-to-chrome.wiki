@@ -1,0 +1,3 @@
+I have to retrieve all your bookmarks from Pinboard in order to generate bookmarks using your selected tags. This is a substantial call that grabs quite a bit of data, so Pinboard limits this call to once every 5 minutes.
+
+To honor that limitation, I store the data in a variable and also store the retrieval timestamp. I check the timestamp before attmpting to get the data again, unless the data is missing because the page was refreshed.
