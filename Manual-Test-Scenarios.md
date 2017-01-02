@@ -33,10 +33,28 @@ Then the API Token validity icon changes back to a red X
 Given I previously entered a valid API Token
   and pressed the Verify Token button
   and the available tags loaded below
+  and the Generate Bookmarks button was not pressed (in the last 5 minutes)
 When I enter an invalid API Token
   and press the Verify Token button
   and press the Generate Bookmarks button
-Then I get a message indicating the call to "/posts/all" failed with a 401 (unauthorized) code
+Then I get a message indicating the call failed with a 401 (unauthorized) code
+
+Given I previously entered a valid API Token
+  and pressed the Verify Token button
+  and the available tags loaded below
+  and the Generate Bookmarks button was not pressed (in the last 5 minutes)
+When I change my API Token via the Pinboard site
+  and press the Generate Bookmarks button
+Then I get a message indicating the call failed with a 401 (unauthorized) code
+
+Given I previously entered a valid API Token
+  and pressed the Verify Token button
+  and the available tags loaded below
+  and the Generate Bookmarks button was pressed (in the last 5 minutes)
+When I enter an invalid API Token
+  and press the Verify Token button
+  and press the Generate Bookmarks button
+Then bookmarks are still generated, using cached data
 
 Given the "API Token" textbox contains no characters
 When I press the Verify Token button
