@@ -1,4 +1,4 @@
-I have to retrieve _all_ of a user's bookmarks from Pinboard in order to generate bookmarks that apply to the selected tags. This is a substantial call that grabs quite a bit of data, and so Pinboard limits calls to `/posts/all` to once every 5 minutes.
+I have to retrieve _all_ of a user's bookmarks from Pinboard in order to generate bookmarks that apply to the selected tags. This is a substantial call that grabs quite a bit of data, and so [Pinboard limits calls](https://pinboard.in/api#limits) to `/posts/all` to once every 5 minutes.
 
 I try to honor that rate limit by doing the following:
 
