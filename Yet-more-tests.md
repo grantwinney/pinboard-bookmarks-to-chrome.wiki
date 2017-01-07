@@ -1,1 +1,1 @@
-[my link](images/settings_menu.png)
+![my link](images/settings_menu.png)
