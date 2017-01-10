@@ -26,7 +26,7 @@ Read _**me**_ `too`.
 
 Just ignore [this](http://www.google.com).
 
-# Next major point!
+# Next major point
 
 * One
 * Two
