@@ -6,4 +6,4 @@ Headin' on...
 
 Read _me_.
 
-[//]: # Does this work as an internal comment?
+[//]: # (Does this work as an internal comment?)
