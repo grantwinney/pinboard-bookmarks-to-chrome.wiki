@@ -1,4 +1,4 @@
-# Important stuff!
+# Important stuff
 
 Oh yes, it's important.
 
