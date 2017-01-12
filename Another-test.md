@@ -1,7 +1,7 @@
 [//]: # (Start of TOC)
 **TABLE OF CONTENTS**
-- <a href="#user-content-eading-one">eading One</a>
-  - <a href="#user-content-heading-one sub blahlblah">Heading One Sub bLahlblah</a>
+- <a href="#user-content-heading-one">Heading One</a>
+  - <a href="#user-content-heading-one-sub-blahlblah">Heading One Sub bLahlblah</a>
 
 ---
 [//]: # (End of TOC)
