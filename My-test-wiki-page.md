@@ -1,8 +1,10 @@
 [//]: # (Start of TOC)
-- # Important stuff
-  - ## Less Important but Relevant Stuff
-    - ### Wassup
-- # Next major point
+**TABLE OF CONTENTS**
+- Important stuff
+  - Less Important but Relevant Stuff
+    - Wassup
+- Next major point
+---
 [//]: # (End of TOC)
 # Important stuff
 

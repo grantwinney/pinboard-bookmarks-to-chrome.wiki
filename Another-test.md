@@ -1,6 +1,8 @@
 [//]: # (Start of TOC)
-- # Heading One
-  - ## Heading One Sub bLahlblah
+**TABLE OF CONTENTS**
+- Heading One
+  - Heading One Sub bLahlblah
+---
 [//]: # (End of TOC)
 # Heading One
 
