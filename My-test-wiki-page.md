@@ -1,12 +1,3 @@
-[//]: # (Start of TOC)
-**TABLE OF CONTENTS**
-- <a href="#user-content-important-stuff">Important stuff</a>
-  - <a href="#user-content-less-important-but-relevant-stuff">Less Important but Relevant Stuff</a>
-    - <a href="#user-content-wassup">Wassup</a>
-- <a href="#user-content-next-major-point">Next major point</a>
-
----
-[//]: # (End of TOC)
 # Important stuff
 
 Oh yes, it's important.
