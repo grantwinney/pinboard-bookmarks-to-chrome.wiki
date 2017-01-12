@@ -1,3 +1,7 @@
+[//]: # (Start of TOC)
+- # Heading One
+  - ## Heading One Sub bLahlblah
+[//]: # (End of TOC)
 # Heading One
 
 Headin' on...

@@ -1,3 +1,9 @@
+[//]: # (Start of TOC)
+- # Important stuff
+  - ## Less Important but Relevant Stuff
+    - ### Wassup
+- # Next major point
+[//]: # (End of TOC)
 # Important stuff
 
 Oh yes, it's important.
