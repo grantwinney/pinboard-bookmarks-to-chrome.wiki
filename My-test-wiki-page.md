@@ -1,9 +1,9 @@
 [//]: # (Start of TOC)
 **TABLE OF CONTENTS**
-- Important stuff
-  - Less Important but Relevant Stuff
-    -<a href="#user-content-wassup">Wassup</a>
-- Next major point
+- <a href="#user-content-mportant-stuff">mportant stuff</a>
+  - <a href="#user-content-less-important but relevant stuff">Less Important but Relevant Stuff</a>
+    - <a href="#user-content-wassup">Wassup</a>
+- <a href="#user-content-ext-major point">ext major point</a>
 
 ---
 [//]: # (End of TOC)
