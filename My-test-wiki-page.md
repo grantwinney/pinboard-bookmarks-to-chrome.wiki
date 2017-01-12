@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Important stuff](#important-stuff)
+  - [Less Important but Relevant Stuff](#less-important-but-relevant-stuff)
+    - [Wassup](#wassup)
+- [Next major point](#next-major-point)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [//]: # (Start of TOC)
 **TABLE OF CONTENTS**
 - <a href="#user-content-important-stuff">Important stuff</a>
