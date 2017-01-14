@@ -1,4 +1,4 @@
-```ruby:Manual-Test-Scenarios.md```
+<<AllPages()>>
 
 ```
 def foo
