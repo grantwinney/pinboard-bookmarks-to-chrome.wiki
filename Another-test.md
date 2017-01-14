@@ -1,3 +1,5 @@
+``ruby:Manual-Test-Scenarios.md```
+
 ```
 def foo
     puts 'bar'
