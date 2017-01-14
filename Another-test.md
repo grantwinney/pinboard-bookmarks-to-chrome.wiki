@@ -1,4 +1,4 @@
-``ruby:Manual-Test-Scenarios.md```
+```ruby:Manual-Test-Scenarios.md```
 
 ```
 def foo
