@@ -6,7 +6,7 @@ When you enter your API token and attempt to verify/validate it, you get a promp
 
 ![](https://cloud.githubusercontent.com/assets/4515694/26087741/1da2c8ca-3a25-11e7-9fd1-03b727d36d29.png)
 
-# Reason 
+# Reason
 
 Something is wrong with the Pinboard service. Instead of validating your API token and returning valid JSON for the extension to consume, it's returning an error page. (The extension tries to parse _that_ and fails.)
 
